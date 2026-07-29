@@ -205,7 +205,7 @@
     "eslint-plugin-vitest": "^0.4.1",
     "jsdom": "^24.1.1",
     "npm-run-all2": "^6.2.2",
-    "postcss": "^8.4.39",
+    "postcss": "^8.5.18",
     "postcss-plugin-namespace": "^0.0.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
